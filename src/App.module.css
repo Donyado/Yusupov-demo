@@ -1,0 +1,7 @@
+.app {
+  height: var(--viewport-height);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-secondary-bg);
+}

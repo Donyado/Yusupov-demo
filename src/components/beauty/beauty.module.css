@@ -1,0 +1,525 @@
+/* === LAYOUT === */
+.screen {
+  height: var(--viewport-height);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-secondary-bg);
+  overflow: hidden;
+}
+
+/* === BACK BAR === */
+.homeBackBar {
+  padding: 10px 16px 0;
+  background: var(--color-bg);
+}
+
+.homeBackBtn {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4F46E5;
+  padding: 4px 0;
+}
+
+/* === HOME === */
+.homeBanner {
+  background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%);
+  padding: 40px 24px 32px;
+  text-align: center;
+}
+
+.homeEmoji { font-size: 56px; margin-bottom: 8px; }
+
+.homeTitle {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.homeSubtitle {
+  font-size: 15px;
+  color: rgba(255,255,255,0.85);
+}
+
+.homeBody {
+  flex: 1;
+  padding: 20px 16px;
+  overflow-y: auto;
+}
+
+.statsRow {
+  display: flex;
+  align-items: center;
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+}
+
+.statNum {
+  font-size: 22px;
+  font-weight: 800;
+  color: #4F46E5;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--color-hint);
+  margin-top: 2px;
+}
+
+.statDivider {
+  width: 1px;
+  height: 32px;
+  background: rgba(0,0,0,0.08);
+}
+
+.featureList {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 20px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.feature:last-child { border-bottom: none; }
+
+.featureIcon { font-size: 20px; }
+
+.featureName {
+  font-size: 12px;
+  color: var(--color-hint);
+}
+
+.featureValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-top: 1px;
+}
+
+.bookBtn {
+  width: 100%;
+  background: linear-gradient(135deg, #4F46E5, #3730A3);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.bookBtn.loading { opacity: 0.7; }
+
+/* === CATEGORY BAR === */
+.catBar {
+  display: flex;
+  gap: 8px;
+  padding: 10px 16px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  background: var(--color-bg);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.catBar::-webkit-scrollbar { display: none; }
+
+.catChip {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--color-secondary-bg);
+  color: var(--color-hint);
+  transition: all var(--transition);
+}
+
+.catChipActive {
+  background: #4F46E5;
+  color: #fff;
+}
+
+/* === SERVICE LIST === */
+.serviceList {
+  flex: 1;
+  padding: 8px 0;
+}
+
+.serviceCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--color-bg);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  text-align: left;
+  transition: background var(--transition);
+}
+
+.serviceCard:active { background: var(--color-secondary-bg); }
+
+.serviceIcon { font-size: 28px; flex-shrink: 0; }
+
+.serviceInfo { flex: 1; }
+
+.serviceName {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.serviceMeta {
+  font-size: 12px;
+  color: var(--color-hint);
+  margin-top: 2px;
+}
+
+.servicePrice {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4F46E5;
+  flex-shrink: 0;
+}
+
+.serviceArrow {
+  font-size: 20px;
+  color: var(--color-hint);
+  flex-shrink: 0;
+}
+
+/* === SELECTED SERVICE TAG === */
+.selectedService {
+  padding: 10px 16px;
+  background: #EEF2FF;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4F46E5;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* === MASTER LIST === */
+.masterList {
+  flex: 1;
+  padding: 8px 0;
+}
+
+.masterCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--color-bg);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.masterCard:active { background: var(--color-secondary-bg); }
+
+.masterPhoto {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.masterInfo { flex: 1; }
+
+.masterName {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.masterSpec {
+  font-size: 12px;
+  color: var(--color-hint);
+  margin-top: 2px;
+}
+
+.masterRating {
+  font-size: 13px;
+  color: var(--color-text);
+  margin-top: 4px;
+}
+
+.masterBio {
+  font-size: 12px;
+  color: var(--color-hint);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+/* === CALENDAR === */
+.calendarWrap {
+  flex: 1;
+  padding: 16px;
+}
+
+.calHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.calNav {
+  font-size: 24px;
+  color: var(--color-button);
+  padding: 4px 12px;
+}
+
+.calMonth {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: capitalize;
+}
+
+.weekRow {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.weekday {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-hint);
+  padding: 4px 0;
+}
+
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.dayCell {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+
+.dayCell:active:not(:disabled) { background: rgba(79,70,229,0.2); }
+
+.dayCellEmpty { pointer-events: none; }
+
+.dayCellPast {
+  color: var(--color-hint);
+  opacity: 0.4;
+}
+
+.dayCellToday {
+  box-shadow: 0 0 0 2px #4F46E5;
+  font-weight: 700;
+}
+
+.dayCellSelected {
+  background: #4F46E5 !important;
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* === TIME SLOTS === */
+.slotsWrap {
+  flex: 1;
+  padding: 16px;
+}
+
+.slotsDate {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  text-transform: capitalize;
+}
+
+.slotsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.slot {
+  padding: 10px 4px;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  border: 1.5px solid rgba(79,70,229,0.4);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  transition: all var(--transition);
+}
+
+.slot:active:not(:disabled) {
+  background: #4F46E5;
+  color: #fff;
+}
+
+.slotBusy {
+  background: var(--color-secondary-bg);
+  border-color: rgba(0,0,0,0.06);
+  color: var(--color-hint);
+  opacity: 0.5;
+}
+
+.slotsLegend {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: var(--color-hint);
+}
+
+.legendDot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.legendFree { background: #4F46E5; }
+.legendBusy { background: rgba(0,0,0,0.12); }
+
+/* === CONFIRM === */
+.confirmWrap {
+  flex: 1;
+  padding: 16px;
+}
+
+.confirmCard {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.confirmCardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.confirmRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+
+.confirmRow:last-child { border-bottom: none; }
+
+.confirmLabel {
+  font-size: 13px;
+  color: var(--color-hint);
+}
+
+.confirmValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: right;
+  max-width: 60%;
+}
+
+.confirmTotal { padding-top: 14px; }
+
+.confirmPrice {
+  font-size: 20px;
+  font-weight: 800;
+  color: #4F46E5;
+}
+
+.confirmFooter {
+  padding: 12px 16px calc(var(--safe-bottom) + 12px);
+  background: var(--color-bg);
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+/* === SUCCESS === */
+.success {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+  text-align: center;
+  gap: 16px;
+}
+
+.successIcon { font-size: 64px; }
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.successCard {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  width: 100%;
+  box-shadow: var(--shadow-card);
+  text-align: left;
+}
+
+.successRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: var(--color-hint);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+
+.successRow:last-child { border-bottom: none; }
+
+.successRow strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.successText {
+  font-size: 14px;
+  color: var(--color-hint);
+  line-height: 1.5;
+}

@@ -1,0 +1,545 @@
+/* === LAYOUT === */
+.screen {
+  height: var(--viewport-height);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-secondary-bg);
+  overflow: hidden;
+}
+
+/* === BACK BAR === */
+.homeBackBar {
+  padding: 10px 16px 0;
+  background: var(--color-bg);
+}
+
+.homeBackBtn {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4F46E5;
+  padding: 4px 0;
+}
+
+/* === HOME / HERO === */
+.hero {
+  background: linear-gradient(135deg, #3730A3 0%, #4F46E5 100%);
+  padding: 36px 24px 28px;
+  text-align: center;
+}
+
+.heroEmoji { font-size: 52px; margin-bottom: 8px; }
+
+.heroTitle {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.heroSubtitle {
+  font-size: 15px;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 14px;
+}
+
+.heroBadges {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.heroBadge {
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 16px;
+}
+
+/* === HOME NAV GRID === */
+.navGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 16px;
+}
+
+.navCard {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition);
+}
+
+.navCard:active { transform: scale(0.96); }
+
+.navIcon { font-size: 32px; }
+
+.navLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* === HOME INFO === */
+.homeInfo {
+  padding: 0 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-hint);
+}
+
+.infoIcon { font-size: 18px; }
+
+/* === PROJECTS === */
+.projectsGrid {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.projectCard {
+  display: block;
+  width: 100%;
+  background: var(--color-bg);
+  border-bottom: 8px solid var(--color-secondary-bg);
+  text-align: left;
+  transition: opacity var(--transition);
+}
+
+.projectCard:active { opacity: 0.85; }
+
+.projectImg {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.projectInfo {
+  padding: 12px 16px;
+}
+
+.projectTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.projectMeta {
+  font-size: 13px;
+  color: var(--color-hint);
+  margin-bottom: 6px;
+}
+
+.projectPrice {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4F46E5;
+  margin-bottom: 8px;
+}
+
+.projectTags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.projectTag {
+  font-size: 11px;
+  font-weight: 600;
+  background: rgba(79,70,229,0.1);
+  color: #4F46E5;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+/* === LIGHTBOX === */
+.lightboxOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: fadeIn 0.2s ease;
+}
+
+.lightbox {
+  background: var(--color-bg);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  animation: scaleIn 0.2s ease;
+}
+
+.lightboxClose {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 14px;
+  z-index: 1;
+}
+
+.lightboxImg {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.lightboxBody {
+  padding: 16px;
+}
+
+.lightboxTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.lightboxMeta {
+  font-size: 13px;
+  color: var(--color-hint);
+  margin-bottom: 8px;
+}
+
+.lightboxDesc {
+  font-size: 14px;
+  color: var(--color-hint);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.lightboxPrice {
+  font-size: 18px;
+  font-weight: 800;
+  color: #4F46E5;
+}
+
+/* === SERVICES === */
+.servicesList {
+  flex: 1;
+  padding: 8px 0;
+}
+
+.serviceItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--color-bg);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.serviceItemIcon { font-size: 28px; flex-shrink: 0; }
+
+.serviceItemInfo { flex: 1; }
+
+.serviceItemName {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.serviceItemMeta {
+  font-size: 12px;
+  color: var(--color-hint);
+  margin-top: 2px;
+}
+
+.serviceItemPrice {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4F46E5;
+  flex-shrink: 0;
+  text-align: right;
+  max-width: 100px;
+}
+
+.servicesCta {
+  margin: 16px;
+  background: linear-gradient(135deg, #3730A3, #4F46E5);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.ctaPrice {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+/* === CALCULATOR === */
+.calcWrap {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.calcSection {}
+
+.calcLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-hint);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.calcLabel strong {
+  color: #4F46E5;
+  text-transform: none;
+  font-size: 16px;
+}
+
+.calcChips {
+  display: flex;
+  gap: 8px;
+}
+
+.calcChip {
+  flex: 1;
+  padding: 10px 8px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--color-bg);
+  color: var(--color-hint);
+  border: 1.5px solid transparent;
+  transition: all var(--transition);
+}
+
+.calcChipActive {
+  border-color: #4F46E5;
+  color: #4F46E5;
+  background: rgba(79,70,229,0.08);
+}
+
+.slider {
+  width: 100%;
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(to right, #4F46E5 0%, #4F46E5 var(--pct, 50%), rgba(0,0,0,0.1) var(--pct, 50%));
+  outline: none;
+  margin: 8px 0 4px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #4F46E5;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(79,70,229,0.4);
+}
+
+.sliderRange {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--color-hint);
+}
+
+.calcResult {
+  background: linear-gradient(135deg, #3730A3, #4F46E5);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.calcResultLabel {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 6px;
+}
+
+.calcResultPrice {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.calcResultNote {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+.calcInfo {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calcInfoItem {
+  font-size: 13px;
+  color: var(--color-hint);
+}
+
+.calcCallBtn {
+  width: 100%;
+  background: linear-gradient(135deg, #3730A3, #4F46E5);
+  color: #fff;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.calcCallBtn.loading { opacity: 0.7; }
+
+/* === CONTACT === */
+.contactWrap {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contactInfo {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.contactInfoItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.contactInfoItem:last-child { border-bottom: none; }
+
+.contactIcon { font-size: 22px; }
+
+.contactInfoLabel {
+  font-size: 12px;
+  color: var(--color-hint);
+}
+
+.contactInfoValue {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-top: 1px;
+}
+
+.contactFormTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formInput {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid rgba(0,0,0,0.08);
+  background: var(--color-bg);
+  font-size: 15px;
+  color: var(--color-text);
+  outline: none;
+  transition: border-color var(--transition);
+}
+
+.formInput:focus { border-color: #4F46E5; }
+
+.formTextarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid rgba(0,0,0,0.08);
+  background: var(--color-bg);
+  font-size: 15px;
+  color: var(--color-text);
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  transition: border-color var(--transition);
+}
+
+.formTextarea:focus { border-color: #4F46E5; }
+
+/* === CONTACT SUCCESS === */
+.contactSuccess {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 32px;
+  text-align: center;
+}
+
+.successIcon { font-size: 64px; }
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.successText {
+  font-size: 15px;
+  color: var(--color-hint);
+  line-height: 1.5;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
